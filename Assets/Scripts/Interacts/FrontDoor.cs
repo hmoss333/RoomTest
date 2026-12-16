@@ -5,26 +5,10 @@ using UnityEngine.SceneManagement;
 
 public class FrontDoor : InteractParent
 {
-    [SerializeField] float waitTime;
-    Coroutine loadSceneRoutine;
-
-    private void Start()
-    {
-        loadSceneRoutine = null;
-    }
-
     public override void Interact()
     {
-        if (loadSceneRoutine == null)
-            loadSceneRoutine = StartCoroutine(LoadSceneRoutine());
-    }
+        base.Interact();
 
-    IEnumerator LoadSceneRoutine()
-    {
-        yield return new WaitForSeconds(waitTime);
-        //Fade to black
-        SceneManager.LoadScene("House");
-
-        loadSceneRoutine = null;
+        SceneManager.LoadSceneAsync("House");
     }
 }

@@ -1,43 +1,37 @@
 ﻿<Properties StartupConfiguration="{3AF548E2-FEB2-48BF-D026-FD446B3BB24B}|">
-  <MultiItemStartupConfigurations />
-  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
-  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
-  <MonoDevelop.Ide.ItemProperties.RoomTest PreferredExecutionTarget="f2d49c50-38b6-4bb2-9a7f-53f52ce039d7" />
-  <MonoDevelop.Ide.DebuggingService.Breakpoints>
-    <BreakpointStore />
-  </MonoDevelop.Ide.DebuggingService.Breakpoints>
-  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="baf411b3-0894-4b04-9b4c-4069207ad8be" />
-  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/Menus/MainMenu.cs">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/Player/Flashlight.cs">
     <Files>
-      <File FileName="Assets/Scripts/Managers/GameManager.cs" Line="300" Column="23" />
-      <File FileName="Assets/Scripts/Managers/WaypointManager.cs" Line="79" Column="18" />
-      <File FileName="Assets/Scripts/Interacts/Objective/InteractAltar.cs" Line="1" Column="1" />
-      <File FileName="Assets/Scripts/Interacts/Objective/InteractObjective.cs" Line="1" Column="1" />
-      <File FileName="Assets/Scripts/Interacts/Objective/MainDoor.cs" Line="1" Column="1" />
-      <File FileName="Assets/Scripts/Player/Player.cs" Line="139" Column="44" />
-      <File FileName="Assets/Scripts/Player/CameraFollow.cs" Line="50" Column="48" />
-      <File FileName="Assets/Scripts/Journal/JournalInteract.cs" Line="1" Column="1" />
-      <File FileName="Assets/Scripts/Interacts/WorldObjects/InteractParent.cs" Line="8" Column="24" />
-      <File FileName="Assets/Scripts/Interacts/Objective/InteractDoor.cs" Line="6" Column="37" />
-      <File FileName="Assets/Scripts/Journal/JournalController.cs" Line="120" Column="17" />
-      <File FileName="Assets/Scripts/Interacts/FrontDoor.cs" Line="26" Column="41" />
-      <File FileName="Assets/Scripts/Player/Flashlight.cs" Line="35" Column="18" />
-      <File FileName="Assets/Scripts/Menus/MainMenu.cs" Line="134" Column="6" />
+      <File FileName="Assets/Scripts/Player/CameraFollow.cs" Line="18" Column="5" />
+      <File FileName="Assets/Scripts/Managers/GameManager.cs" Line="243" Column="62" />
+      <File FileName="Assets/Scripts/Interacts/FrontDoor.cs" Line="4" Column="1" />
+      <File FileName="Assets/Scripts/Player/Flashlight.cs" Line="38" Column="56" />
     </Files>
     <Pads>
       <Pad Id="ProjectPad">
         <State name="__root__">
-          <Node name="RoomTest" expanded="True" selected="True" />
-        </State>
-      </Pad>
-      <Pad Id="MonoDevelop.Debugger.WatchPad">
-        <State />
-      </Pad>
-      <Pad Id="MonoDevelop.UnitTesting.TestPad">
-        <State name="__root__">
-          <Node name="Unity" selected="True" />
+          <Node name="RoomTest" expanded="True">
+            <Node name="Assets" expanded="True">
+              <Node name="Scripts" expanded="True">
+                <Node name="Interacts" expanded="True">
+                  <Node name="Objective" expanded="True" />
+                </Node>
+                <Node name="Managers" expanded="True" />
+                <Node name="Player" expanded="True">
+                  <Node name="Flashlight.cs" selected="True" />
+                </Node>
+              </Node>
+            </Node>
+          </Node>
         </State>
       </Pad>
     </Pads>
   </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.RoomTest PreferredExecutionTarget="f2d49c50-38b6-4bb2-9a7f-53f52ce039d7" />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="4a4093b6-6cce-49f0-83e9-90f8300a0922" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
 </Properties>
