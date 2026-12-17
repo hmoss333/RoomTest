@@ -94,6 +94,8 @@
     <Compile Include="Assets/Scripts/Interacts/FlickerLight.cs" />
     <Compile Include="Assets/Scripts/Player/Flashlight.cs" />
     <Compile Include="Assets/Scripts/Interacts/Objective/MainDoor.cs" />
+    <Compile Include="Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Scripts/DrawerMech.cs" />
+    <Compile Include="Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Scripts/DoorMech.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets/ProCore/ProBuilder/Shader/pb_ScrollHighlight.shader" />
@@ -106,6 +108,7 @@
     <None Include="Assets/ProCore/ProBuilder/Classes/ProBuilderMeshOps-Unity5.dll" />
     <None Include="Assets/ProCore/ProBuilder/Classes/ClassesLib/KdTreeLib.dll" />
     <None Include="Assets/ProCore/ProBuilder/Shader/pb_UnlitSolidColor.shader" />
+    <None Include="Assets/Imported/FreeOpenBuilding_1.1.2/FOB_Props/Material/UseMaterialFromBuildingFolder.txt" />
     <None Include="Assets/ProCore/ProBuilder/About/Font/SIL Open Font License.txt" />
     <None Include="Assets/ProCore/ProBuilder/Classes/ClassesLib/Poly2Tri.dll" />
     <None Include="Assets/ProCore/ProBuilder/Shader/DiffuseTextureBlend.shader" />
@@ -120,8 +123,10 @@
     <None Include="Assets/ProCore/ProBuilder/Shader/pb_NormalPreview.shader" />
     <None Include="Assets/ProCore/ProBuilder/About/changelog.txt" />
     <None Include="Assets/ProCore/ProBuilder/Shader/pb_TransparentOverlay.shader" />
+    <None Include="Assets/Imported/FreeOpenBuilding_1.1.2/FOB_Props/Texture/UseTextureFromBuildingFolder.txt" />
     <None Include="Assets/ProCore/ProBuilder/Shader/pb_SelectionPicker.shader" />
     <None Include="Assets/ProCore/ProBuilder/Classes/ClassesLib/pb_Stl.dll" />
+    <None Include="Assets/Imported/_Television_set/SpecGrayscaleSF.shader" />
     <None Include="Assets/ProCore/ProBuilder/Shader/DiffuseVertexColor.shader" />
   </ItemGroup>
   <ItemGroup>

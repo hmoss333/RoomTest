@@ -1,0 +1,866 @@
+Unity Editor version:    2021.2.20f1 (bcf509533812)
+Branch:                  HEAD
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 26.6.2 (Build 25G83)
+Darwin version:          25.6.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        24576 MB
+Using pre-set license
+Pro License: YES
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/2021.2.20f1/Unity.app/Contents/MacOS/Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+/Users/henrymoss/Documents/GitHub/RoomTest
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+50153
+Successfully changed project path to: /Users/henrymoss/Documents/GitHub/RoomTest
+/Users/henrymoss/Documents/GitHub/RoomTest
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Refreshing native plugins compatible for Editor in 35.21 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2021.2.20f1 (bcf509533812)
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/2021.2.20f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/henrymoss/Documents/GitHub/RoomTest/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+ preferred device: Apple M4 Pro (high power)
+Metal devices available: 1
+0: Apple M4 Pro (high power)
+Using device Apple M4 Pro (high power)
+Initializing Metal device caps: Apple M4 Pro
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/2021.2.20f1/Unity.app/Contents/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/2021.2.20f1/Unity.app/Contents/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/2021.2.20f1/Unity.app/Contents/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56122
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/2021.2.20f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/2021.2.20f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/2021.2.20f1/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/2021.2.20f1/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.000678 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 37.40 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.230 seconds
+Domain Reload Profiling:
+	ReloadAssembly (231ms)
+		BeginReloadAssembly (18ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (0ms)
+		EndReloadAssembly (171ms)
+			LoadAssemblies (18ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (40ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (12ms)
+			SetupLoadedEditorAssemblies (104ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (17ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (37ms)
+				BeforeProcessingInitializeOnLoad (1ms)
+				ProcessInitializeOnLoadAttributes (33ms)
+				ProcessInitializeOnLoadMethodAttributes (16ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.001530 seconds.
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/YamlDotNet/Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/DotNetZip/Unity.VisualScripting.IonicZip.dll
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.29 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.499 seconds
+Domain Reload Profiling:
+	ReloadAssembly (499ms)
+		BeginReloadAssembly (141ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (2ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (111ms)
+		EndReloadAssembly (315ms)
+			LoadAssemblies (23ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (92ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (25ms)
+			SetupLoadedEditorAssemblies (154ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (6ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (29ms)
+				ProcessInitializeOnLoadAttributes (108ms)
+				ProcessInitializeOnLoadMethodAttributes (10ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (1ms)
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launching external process: /Applications/Unity/Hub/Editor/2021.2.20f1/Unity.app/Contents/Tools/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
+Refreshing native plugins compatible for Editor in 0.22 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3218 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 27 unused Assets / (66.6 KB). Loaded Objects now: 3720.
+Memory consumption went from 51.1 MB to 51.0 MB.
+Total: 1.679750 ms (FindLiveObjects: 0.100917 ms CreateObjectMapping: 0.027333 ms MarkObjects: 1.495750 ms  DeleteObjects: 0.055375 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 5017.064549 seconds.
+  path: Assets/Imported/_Television_set/1.mat
+  artifactKey: Guid(31bf4fd76097dba43b674789cbdad406) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/_Television_set/1.mat using Guid(31bf4fd76097dba43b674789cbdad406) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4565adc7dd39bc3fca83617f9636bd84') in 0.544064 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Imported/_Television_set/TV_90_pic.prefab
+  artifactKey: Guid(e6b4fced9d9b2be4d8e4b5756ef723ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/_Television_set/TV_90_pic.prefab using Guid(e6b4fced9d9b2be4d8e4b5756ef723ea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37d615dbbc1772ca1fa01e10c24493c9') in 0.093176 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 82.534996 seconds.
+  path: Assets/Imported/CrowArt - PBR Cardboard Box/Materials/m_cardboardBox_1.mat
+  artifactKey: Guid(ccdf908219c056e47b7042e940f76eea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/CrowArt - PBR Cardboard Box/Materials/m_cardboardBox_1.mat using Guid(ccdf908219c056e47b7042e940f76eea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dd6306fe00b2a724836653903345c057') in 0.173193 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000119 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/tree/editableMaterial/treeMaterial.mat
+  artifactKey: Guid(d75bd6a5a32a51369ad7be6de5d0d050) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/tree/editableMaterial/treeMaterial.mat using Guid(d75bd6a5a32a51369ad7be6de5d0d050) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '617e846a1f5a35012633f0e5c9e92f6a') in 0.010091 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/rocks/rock/editableMAterial/rockMaterial.mat
+  artifactKey: Guid(006deb79e4e515a6faa3c01b735fd1c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/rocks/rock/editableMAterial/rockMaterial.mat using Guid(006deb79e4e515a6faa3c01b735fd1c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eccc4ca56b20e1df38a11b7d8462b8e9') in 0.136142 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/shrubs/littleLeavesShrub/littleLeavesShrub.fbx
+  artifactKey: Guid(01aa103a29aa99b7686b9ec61c48fde4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/shrubs/littleLeavesShrub/littleLeavesShrub.fbx using Guid(01aa103a29aa99b7686b9ec61c48fde4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cb81d980412c7ee40e2b23a9aa9ab667') in 2.865722 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Imported/_Television_set/Sources/Materials/Tv_3_4_default_Default_color.mat
+  artifactKey: Guid(1e694609166df422ca8302f1b8fbc6a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/_Television_set/Sources/Materials/Tv_3_4_default_Default_color.mat using Guid(1e694609166df422ca8302f1b8fbc6a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5b37691f45ac8d44f98dd2397cde107d') in 0.010440 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/deadTrees/drySimpleTree/drySimpleTree.fbx
+  artifactKey: Guid(96446aea739513405b3032ea09a7f075) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/deadTrees/drySimpleTree/drySimpleTree.fbx using Guid(96446aea739513405b3032ea09a7f075) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a17545019feae1b40fb0a58449df9841') in 0.012232 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Imported/sedan/pref/Materials/untitled1-unnamed.mat
+  artifactKey: Guid(25595dec8df89504ca208f1f4bb003d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/pref/Materials/untitled1-unnamed.mat using Guid(25595dec8df89504ca208f1f4bb003d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '517d5087cb12c0f6e3a36193a3778646') in 0.003665 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Imported/sedan/Materials/wheel2.mat
+  artifactKey: Guid(e9a45f31da8dc4849b9bfc3357de5124) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/Materials/wheel2.mat using Guid(e9a45f31da8dc4849b9bfc3357de5124) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6d7cf3ef1220a21323207fb9899bd119') in 0.088503 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/shrubs/bigLeavesShrubs/bigLeavesShrubs.fbx
+  artifactKey: Guid(606069ef88593eae49cdff6264762507) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/shrubs/bigLeavesShrubs/bigLeavesShrubs.fbx using Guid(606069ef88593eae49cdff6264762507) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8ce58441d128cafc21f512e60133f684') in 0.014467 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/deadTrees/dryPurpleTree/editableMaterial/TreeMaterial.mat
+  artifactKey: Guid(2428aed87f019d05ebc4d3231d92cb02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/deadTrees/dryPurpleTree/editableMaterial/TreeMaterial.mat using Guid(2428aed87f019d05ebc4d3231d92cb02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1f1058e73977b478577ac2b41b2e015d') in 0.003773 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/shrubs/littleLeavesShrub/editableMaterials/shrubMaterial.mat
+  artifactKey: Guid(c25517ee5a76f09549ca2824ff138bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/shrubs/littleLeavesShrub/editableMaterials/shrubMaterial.mat using Guid(c25517ee5a76f09549ca2824ff138bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5eb7abdbd00653c9b31a0b0c5f7c2eb7') in 0.003766 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/shrubs/shrub/editableMaterials/shrubMaterial.mat
+  artifactKey: Guid(841528ee7fc39b544960d9bb24d93fa8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/shrubs/shrub/editableMaterials/shrubMaterial.mat using Guid(841528ee7fc39b544960d9bb24d93fa8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b8b480a6acd85cdbaa4f58b826ee5a3b') in 0.003737 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/simpleTree/editableMaterials/treeMaterial.mat
+  artifactKey: Guid(787bea74b57e4adf9bfb0835d1cf9610) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/simpleTree/editableMaterials/treeMaterial.mat using Guid(787bea74b57e4adf9bfb0835d1cf9610) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5a890ebe2272b4df544794e4541b9419') in 0.003739 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/fallenBranchesTree/editableMaterial/treeMaterial.mat
+  artifactKey: Guid(d419757e99341f882906d71e95a69d77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/fallenBranchesTree/editableMaterial/treeMaterial.mat using Guid(d419757e99341f882906d71e95a69d77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bcd2896d5b917a88541eb1347d180b24') in 0.003559 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Imported/sedan/fbx/Materials/untitled1-unnamed.mat
+  artifactKey: Guid(2a5fe4758549aaf4a983495192ddaf1a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/fbx/Materials/untitled1-unnamed.mat using Guid(2a5fe4758549aaf4a983495192ddaf1a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f1c3167e23863e9d94108ded996d06ad') in 0.003505 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Imported/sedan/pref/Materials/untitled1-Material__mirror_png.mat
+  artifactKey: Guid(ab918e337825c994a8b4632d751a31ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/pref/Materials/untitled1-Material__mirror_png.mat using Guid(ab918e337825c994a8b4632d751a31ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9aa31b4d06bde0ab6321c0544f5770ab') in 0.004507 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/ProCore/ProBuilder/API Examples/Icosphere FFT/Skybox/Space.mat
+  artifactKey: Guid(de1a4762e946d7a439d86780c041e661) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ProCore/ProBuilder/API Examples/Icosphere FFT/Skybox/Space.mat using Guid(de1a4762e946d7a439d86780c041e661) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3046bd346696ff91ffdf5640c5f2e427') in 0.198171 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/ProCore/ProBuilder/Resources/Materials/NoDraw.mat
+  artifactKey: Guid(6cbf8ff303d34df44b45c5624d244052) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ProCore/ProBuilder/Resources/Materials/NoDraw.mat using Guid(6cbf8ff303d34df44b45c5624d244052) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed097444470494436e6690fe7218bb8b') in 0.018226 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Imported/sedan/Materials/wheel.mat
+  artifactKey: Guid(77120c3918f330849bd17d7ffb5b18c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/Materials/wheel.mat using Guid(77120c3918f330849bd17d7ffb5b18c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'def0f657b7041b3661985ab412909ff1') in 0.004254 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Imported/sedan/fbx/Materials/UV2.mat
+  artifactKey: Guid(282eddb3c8580844ab0b87fc2012f6fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/fbx/Materials/UV2.mat using Guid(282eddb3c8580844ab0b87fc2012f6fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '82c468a9b964c2f83df2e981a354b5e1') in 0.004360 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/bigLeavesTree/bigLeavesTree.fbx
+  artifactKey: Guid(331e6cacaa5064ecb91f918c9aca93fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/bigLeavesTree/bigLeavesTree.fbx using Guid(331e6cacaa5064ecb91f918c9aca93fd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c8d3d859aa08b2b3935eba8fc841aeac') in 0.014667 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/deadTrees/dryTree/dryTree.fbx
+  artifactKey: Guid(a447a4862bfecf9b48155669d7db9f02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/deadTrees/dryTree/dryTree.fbx using Guid(a447a4862bfecf9b48155669d7db9f02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '68b52d4a54b832f331f130fe61152896') in 0.013875 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Imported/_Television_set/Sources/Materials/Material #25.mat
+  artifactKey: Guid(e90cd269f2f0445729392f3d73116a96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/_Television_set/Sources/Materials/Material #25.mat using Guid(e90cd269f2f0445729392f3d73116a96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a54f50216c5d23db00aae13640c5ba63') in 0.003558 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Imported/sedan/fbx/Materials/wheel.mat
+  artifactKey: Guid(2c68446f02bbf8546b7bad61d08685a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/fbx/Materials/wheel.mat using Guid(2c68446f02bbf8546b7bad61d08685a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a82b035859517cb3d0ed2231bedcbbd7') in 0.004699 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Imported/sedan/pref/Materials/sedan-unnamed.mat
+  artifactKey: Guid(58cb27199ca0e324eaf17d91bf9715aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/pref/Materials/sedan-unnamed.mat using Guid(58cb27199ca0e324eaf17d91bf9715aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ac0a0474a84cbd3cde15fe1e4d485eba') in 0.003890 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Imported/_Television_set/Sources/Materials/Tv_1_2_default_Default_color.mat
+  artifactKey: Guid(822bee30b74104a679032991b4f19bcb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/_Television_set/Sources/Materials/Tv_1_2_default_Default_color.mat using Guid(822bee30b74104a679032991b4f19bcb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8c976e4f836b752767a8d793b182d1f2') in 0.003619 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/ProCore/ProBuilder/Resources/Materials/UnlitVertexColor.mat
+  artifactKey: Guid(6db7bfac3a973f84bbccc95d60c5dc34) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ProCore/ProBuilder/Resources/Materials/UnlitVertexColor.mat using Guid(6db7bfac3a973f84bbccc95d60c5dc34) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '789e4dd4851c1247398cfd424a92b886') in 0.008974 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Imported/sedan/fbx/Materials/untitled1-Material__mirror_png.mat
+  artifactKey: Guid(5aa7131f66048574e82db4d6d9135e73) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/fbx/Materials/untitled1-Material__mirror_png.mat using Guid(5aa7131f66048574e82db4d6d9135e73) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bd43d0aabea6ee0c2f4ef2091733dc87') in 0.004905 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/shrubs/bigLeavesShrubs/editableMaterials/shrubsMaterial.mat
+  artifactKey: Guid(21f650163a1f53258841019fce3de45c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/shrubs/bigLeavesShrubs/editableMaterials/shrubsMaterial.mat using Guid(21f650163a1f53258841019fce3de45c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cf8d6ce6230144714e86d38988cdec59') in 0.004689 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Imported/sedan/fbx/Materials/untitled2-Material__glass_png.mat
+  artifactKey: Guid(e38394cf5fa52a34e8b2d449d4f951ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/fbx/Materials/untitled2-Material__glass_png.mat using Guid(e38394cf5fa52a34e8b2d449d4f951ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6cafdd9e25d4adf76873ddd287e20298') in 0.004069 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/purpleTree/editableMaterials/TreeMaterial.mat
+  artifactKey: Guid(2758adbd444112e50b61e512c46c0fd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/purpleTree/editableMaterials/TreeMaterial.mat using Guid(2758adbd444112e50b61e512c46c0fd0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2cc9f103dbf82099ebc6c9235db5b37d') in 0.005529 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Imported/sedan/fbx/Materials/untitled2-Material__mirror_png.mat
+  artifactKey: Guid(9ae6adda72ede4e46b389f07f51aa1c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/fbx/Materials/untitled2-Material__mirror_png.mat using Guid(9ae6adda72ede4e46b389f07f51aa1c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3cfce1272516339539eced550037aaeb') in 0.003814 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/bigLeavesTree/editableMaterials/TreeMaterial.mat
+  artifactKey: Guid(a8b7017bfcb262a319b78b3ad74b10b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/bigLeavesTree/editableMaterials/TreeMaterial.mat using Guid(a8b7017bfcb262a319b78b3ad74b10b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '627a6bb010272d537a1b49c4aea4e433') in 0.003539 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/tree/tree.fbx
+  artifactKey: Guid(f14cb1c1dbd9f186e8c5fffbe4226805) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/tree/tree.fbx using Guid(f14cb1c1dbd9f186e8c5fffbe4226805) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a248786fa7afc8948aaa02ca60080899') in 0.026682 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Imported/sedan/fbx/Materials/sedan-Material__glass_png.mat
+  artifactKey: Guid(850d812b84fbf1647b4f89b97a234f05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/fbx/Materials/sedan-Material__glass_png.mat using Guid(850d812b84fbf1647b4f89b97a234f05) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c935ea823e5e90a0ddb697c93b83abce') in 0.004104 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 2.997388 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/shrubs/littleLeavesShrub/editableMaterials/leavesMaterial.mat
+  artifactKey: Guid(6cb491792e4b7313ea930d107eda703f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/shrubs/littleLeavesShrub/editableMaterials/leavesMaterial.mat using Guid(6cb491792e4b7313ea930d107eda703f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '06b8c7dbec1c9ead20d7ef5a1f68c9eb') in 0.013302 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/shrubs/shrub/editableMaterials/leavesMaterial.mat
+  artifactKey: Guid(1a477a76ef1af2f4eaf8f83087aab051) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/shrubs/shrub/editableMaterials/leavesMaterial.mat using Guid(1a477a76ef1af2f4eaf8f83087aab051) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '38737dc49db592964b89050954c16554') in 0.003476 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 1.139809 seconds.
+  path: Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/bigLeavesTree/editableMaterials/leavesMaterial.mat
+  artifactKey: Guid(66437b4c7b3af3279bbb8e06d605beed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/polygonTrees/polygonTrees/models/trees/trees/bigLeavesTree/editableMaterials/leavesMaterial.mat using Guid(66437b4c7b3af3279bbb8e06d605beed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '618b61bed2af32c9f981e2e80a961ced') in 0.011516 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.380983 seconds.
+  path: Assets/ProCore/ProBuilder/Resources/Materials/InvisibleFace.mat
+  artifactKey: Guid(ff383952e5ab4984fa6d78dc45f912ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ProCore/ProBuilder/Resources/Materials/InvisibleFace.mat using Guid(ff383952e5ab4984fa6d78dc45f912ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c09ecca59cc1e146b66ea75706060f4e') in 0.010710 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.454316 seconds.
+  path: Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Mesh/Materials/Glass.mat
+  artifactKey: Guid(7e56c661dda77460188825bf481beb50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Mesh/Materials/Glass.mat using Guid(7e56c661dda77460188825bf481beb50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ccf659a155d5b519e3d83b5a0bab6370') in 0.005206 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/HomeStuff/Materials/Ground.mat
+  artifactKey: Guid(d9ed81d4fbf959a468e53f1553e4cb45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/HomeStuff/Materials/Ground.mat using Guid(d9ed81d4fbf959a468e53f1553e4cb45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '875ac3a3c8938a4919a00267c628b09b') in 0.005706 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/ProCore/ProBuilder/API Examples/Runtime Editing/Materials/instructions.mat
+  artifactKey: Guid(247a692b4ab40424eb62d238e05454d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ProCore/ProBuilder/API Examples/Runtime Editing/Materials/instructions.mat using Guid(247a692b4ab40424eb62d238e05454d9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0312525bd0b14cca361e7aec6bf4a75d') in 0.022984 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.065211 seconds.
+  path: Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Mesh/Window_2.fbx
+  artifactKey: Guid(7db785f888d058642bc874bde6307b40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Mesh/Window_2.fbx using Guid(7db785f888d058642bc874bde6307b40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f7a5f9901eb43870067686b200da3486') in 0.208749 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Materials/Fonts/shorthand.ttf
+  artifactKey: Guid(b135ad1154dee5c4ba455ff208535f97) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Fonts/shorthand.ttf using Guid(b135ad1154dee5c4ba455ff208535f97) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4a7473a2510f1ae14367cc2c28187fca') in 0.567699 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Mesh/Window_1.fbx
+  artifactKey: Guid(e311f334e1cafed41a2db7582b407d44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Mesh/Window_1.fbx using Guid(e311f334e1cafed41a2db7582b407d44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6c961ae250aae5ae5bdbcf27bba019db') in 0.020777 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Imported/Industrial building/Garage/Materials/garage.mat
+  artifactKey: Guid(ee132db02601790449a929986bdb4be7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/Industrial building/Garage/Materials/garage.mat using Guid(ee132db02601790449a929986bdb4be7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '45ea0ee8e855a1b2965c3f426e0267bb') in 0.156468 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Materials/Fonts/HandiSkript.ttf
+  artifactKey: Guid(69ac4407ece195c4493c37780adcd7a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Fonts/HandiSkript.ttf using Guid(69ac4407ece195c4493c37780adcd7a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '39340de02cecd5d8b57bf599e7589d2a') in 0.007238 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 3.590554 seconds.
+  path: Assets/ProCore/ProBuilder/Resources/Materials/FacePicker.mat
+  artifactKey: Guid(938152868a4b95549b1f1bbd0253ac42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ProCore/ProBuilder/Resources/Materials/FacePicker.mat using Guid(938152868a4b95549b1f1bbd0253ac42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7d60d0b6a0c506d2f41af2f8f3a7a83c') in 0.015485 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Mesh/Materials/FOB_1.mat
+  artifactKey: Guid(6711b039bf2a1492098a4cf0bdc6cf68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Mesh/Materials/FOB_1.mat using Guid(6711b039bf2a1492098a4cf0bdc6cf68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '521e9c903ec6aa8d6789a24b64c9c675') in 0.007212 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Material/FOB_Opaque.mat
+  artifactKey: Guid(e3dec620ecd879248a90f60078c69962) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Material/FOB_Opaque.mat using Guid(e3dec620ecd879248a90f60078c69962) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1e67133ee287fd214e06dc46ee51f873') in 0.138828 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 14.030260 seconds.
+  path: Assets/Imported/sedan/pref/sedanpref.prefab
+  artifactKey: Guid(85abc66ee2c921c4f94d78ff0bae4348) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/sedan/pref/sedanpref.prefab using Guid(85abc66ee2c921c4f94d78ff0bae4348) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6587674c0785fbd9d696a44908a7b406') in 0.027145 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 229.491878 seconds.
+  path: Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Prefab/Building/FOB_LOD.prefab
+  artifactKey: Guid(2f9ac039a10be514dbfc03631d59a9c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Imported/FreeOpenBuilding_1.1.2/FOB_1/Prefab/Building/FOB_LOD.prefab using Guid(2f9ac039a10be514dbfc03631d59a9c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b7447e48aedf3fac11fb4bf0dc3b1043') in 0.225590 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001081 seconds.
+Begin MonoManager ReloadAssembly
+Thread 0x32d107000 may have been prematurely finalized
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/YamlDotNet/Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/DotNetZip/Unity.VisualScripting.IonicZip.dll
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.22 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.432 seconds
+Domain Reload Profiling:
+	ReloadAssembly (433ms)
+		BeginReloadAssembly (62ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (2ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (23ms)
+		EndReloadAssembly (330ms)
+			LoadAssemblies (30ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (97ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (152ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (8ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (31ms)
+				ProcessInitializeOnLoadAttributes (101ms)
+				ProcessInitializeOnLoadMethodAttributes (11ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (1ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.61 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3195 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 21 unused Assets / (39.3 KB). Loaded Objects now: 3774.
+Memory consumption went from 73.6 MB to 73.6 MB.
+Total: 1.788208 ms (FindLiveObjects: 0.100125 ms CreateObjectMapping: 0.028041 ms MarkObjects: 1.614792 ms  DeleteObjects: 0.044916 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001039 seconds.
+Begin MonoManager ReloadAssembly
+Thread 0x32d107000 may have been prematurely finalized
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/YamlDotNet/Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/DotNetZip/Unity.VisualScripting.IonicZip.dll
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.22 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.384 seconds
+Domain Reload Profiling:
+	ReloadAssembly (384ms)
+		BeginReloadAssembly (64ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (2ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (31ms)
+		EndReloadAssembly (285ms)
+			LoadAssemblies (19ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (86ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (25ms)
+			SetupLoadedEditorAssemblies (134ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (29ms)
+				ProcessInitializeOnLoadAttributes (89ms)
+				ProcessInitializeOnLoadMethodAttributes (9ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (1ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.46 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3195 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 20 unused Assets / (38.6 KB). Loaded Objects now: 3777.
+Memory consumption went from 78.8 MB to 78.7 MB.
+Total: 12.347791 ms (FindLiveObjects: 0.086208 ms CreateObjectMapping: 0.029125 ms MarkObjects: 12.198125 ms  DeleteObjects: 0.034041 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001019 seconds.
+Begin MonoManager ReloadAssembly
+Thread 0x31e993000 may have been prematurely finalized
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/YamlDotNet/Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/DotNetZip/Unity.VisualScripting.IonicZip.dll
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.25 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.382 seconds
+Domain Reload Profiling:
+	ReloadAssembly (383ms)
+		BeginReloadAssembly (48ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (2ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (13ms)
+		EndReloadAssembly (298ms)
+			LoadAssemblies (20ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (84ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (25ms)
+			SetupLoadedEditorAssemblies (149ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (7ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (30ms)
+				ProcessInitializeOnLoadAttributes (100ms)
+				ProcessInitializeOnLoadMethodAttributes (11ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (1ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.56 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3195 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 20 unused Assets / (38.6 KB). Loaded Objects now: 3780.
+Memory consumption went from 84.0 MB to 84.0 MB.
+Total: 1.712583 ms (FindLiveObjects: 0.096958 ms CreateObjectMapping: 0.029083 ms MarkObjects: 1.542000 ms  DeleteObjects: 0.044083 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000999 seconds.
+Begin MonoManager ReloadAssembly
+Thread 0x31e707000 may have been prematurely finalized
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/YamlDotNet/Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/DotNetZip/Unity.VisualScripting.IonicZip.dll
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.31 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.438 seconds
+Domain Reload Profiling:
+	ReloadAssembly (438ms)
+		BeginReloadAssembly (69ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (24ms)
+		EndReloadAssembly (329ms)
+			LoadAssemblies (30ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (97ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (151ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (8ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (33ms)
+				ProcessInitializeOnLoadAttributes (99ms)
+				ProcessInitializeOnLoadMethodAttributes (11ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (2ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.51 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3195 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 20 unused Assets / (38.7 KB). Loaded Objects now: 3783.
+Memory consumption went from 89.1 MB to 89.1 MB.
+Total: 1.799250 ms (FindLiveObjects: 0.097125 ms CreateObjectMapping: 0.030208 ms MarkObjects: 1.605834 ms  DeleteObjects: 0.065666 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001664 seconds.
+Begin MonoManager ReloadAssembly
+Thread 0x31e747000 may have been prematurely finalized
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/YamlDotNet/Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/DotNetZip/Unity.VisualScripting.IonicZip.dll
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.28 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.393 seconds
+Domain Reload Profiling:
+	ReloadAssembly (393ms)
+		BeginReloadAssembly (47ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (2ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (13ms)
+		EndReloadAssembly (311ms)
+			LoadAssemblies (20ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (85ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (29ms)
+			SetupLoadedEditorAssemblies (153ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (8ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (30ms)
+				ProcessInitializeOnLoadAttributes (103ms)
+				ProcessInitializeOnLoadMethodAttributes (11ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (2ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.60 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3195 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 20 unused Assets / (38.7 KB). Loaded Objects now: 3786.
+Memory consumption went from 94.4 MB to 94.3 MB.
+Total: 1.794417 ms (FindLiveObjects: 0.108833 ms CreateObjectMapping: 0.028333 ms MarkObjects: 1.613959 ms  DeleteObjects: 0.042333 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001266 seconds.
+Begin MonoManager ReloadAssembly
+Thread 0x318ec7000 may have been prematurely finalized
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/YamlDotNet/Unity.VisualScripting.YamlDotNet.dll
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory doesn't match image /Users/henrymoss/Documents/GitHub/RoomTest/Library/PackageCache/com.unity.visualscripting@1.7.6/Editor/VisualScripting.Core/Dependencies/DotNetZip/Unity.VisualScripting.IonicZip.dll
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.30 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.391 seconds
+Domain Reload Profiling:
+	ReloadAssembly (391ms)
+		BeginReloadAssembly (47ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (2ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (13ms)
+		EndReloadAssembly (308ms)
+			LoadAssemblies (19ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (84ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (26ms)
+			SetupLoadedEditorAssemblies (154ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (8ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (31ms)
+				ProcessInitializeOnLoadAttributes (103ms)
+				ProcessInitializeOnLoadMethodAttributes (12ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (2ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.62 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3195 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 20 unused Assets / (38.6 KB). Loaded Objects now: 3789.
+Memory consumption went from 99.5 MB to 99.5 MB.
+Total: 1.706416 ms (FindLiveObjects: 0.110167 ms CreateObjectMapping: 0.028625 ms MarkObjects: 1.528250 ms  DeleteObjects: 0.038500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
